@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "Gesture Christmas Tree",
+  "description": ""
+}
